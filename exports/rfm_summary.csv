@@ -1,0 +1,9 @@
+segment,customers,avg_recency_days,avg_completed_orders,avg_total_revenue,segment_revenue
+at_risk_high_value,917,409.71,3.82,884.54,811127.40
+potential_loyalists,703,127.84,3.49,842.41,592215.88
+needs_attention,564,377.99,1.49,376.36,212266.24
+champions,167,19.37,4.98,1264.13,211109.35
+loyal,146,18.22,1.97,348.24,50842.72
+hibernating,216,454.13,1.00,149.10,32204.96
+new_customers,59,18.27,1.00,219.73,12963.97
+no_purchase,1228,,0.00,0.00,0.00
